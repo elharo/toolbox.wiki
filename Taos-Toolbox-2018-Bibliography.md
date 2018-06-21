@@ -29,6 +29,7 @@
 * Little Brother - Cory Doctorow
 * Pathological by Jinkang Wang and Jeremy Tiang
 * The Prince and the Pauper by Mark Twain
+* Huck Finn by Mark Twain
 * The Davinci Code Dan Brown
 * Vorkosigan Saga Lois McMaster Bujold
 * The Vampyre by Dr. John William Polidori
