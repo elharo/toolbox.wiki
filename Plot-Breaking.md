@@ -16,6 +16,7 @@ Might be able to use Scrivener cork board view and a projector; but tactile card
     * One card in column per scene, color coded to match POV character
     * 3 R's: End each column (act) on a reveal, reversal, or raising the stakes. (Or more than one)
     * Offscreen events on card in parentheses
+* Additional columns as needed to track artifacts, geography, etc. 
 
 ## Previous Years
 [2012](https://franwilde.wordpress.com/2012/06/25/breaking-plot-8/)
