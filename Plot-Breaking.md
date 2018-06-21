@@ -18,5 +18,10 @@ Might be able to use Scrivener cork board view and a projector; but tactile card
     * Offscreen events on card in parentheses
 * Additional columns as needed to track artifacts, geography, etc. 
 
+## Process
+
+* 4-5 people in room
+* Author facilitates
+
 ## Previous Years
 [2012](https://franwilde.wordpress.com/2012/06/25/breaking-plot-8/)
