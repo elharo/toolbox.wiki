@@ -1,8 +1,6 @@
 ## Materials
 
-* Index cards
-* Multicolored markers
-* Tape
+* Index cards, Multicolored markers, and Scotch tape OR Multicolored PostIt Notes and Black markers
 * A blank wall
 * A camera (phone will do) to take a picture of the result
 
