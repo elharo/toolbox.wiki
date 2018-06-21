@@ -102,4 +102,5 @@
 * Star Wars
 * The Empire Strikes Back
 * The Matrix
-* A.I. - Spielberg
+* A.I. - Stephen Spielberg
+* Avatar - James Cameron
