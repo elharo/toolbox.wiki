@@ -7,7 +7,7 @@
 ## By Instructors
 
 
-* Beggars in Spain by Nancy Kress
+* [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/) by Nancy Kress
 * Dogs by Nancy Kress
 * By Fools Like Me by Nancy Kress
 * Kitty Goes to Washington by Carrie Vaughn
