@@ -1,0 +1,5 @@
+* Character column on left: one card per character, color coded
+* Mystery column on right: One card per unsolved mystery. Remove each card as it's resolved.
+* Acts columns in middle: One column per act.
+    * One card in column per scene
+    * 3 R's: End each column (act) on a reveal, reversal, or raising the stakes. (Or more than one)
