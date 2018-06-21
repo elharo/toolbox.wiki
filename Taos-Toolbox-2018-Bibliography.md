@@ -15,4 +15,67 @@
 * Pathological by Jinkang Wang and Jeremy Tiang
 * The Prince and the Pauper by Mark Twain
 * The Davinci Code Dan Brown
+* Vorkosigan Saga Lois McMaster Bujold
 * The Vampyre by Dr. John William Polidori
+* Great Expectations Charles Dickens
+* Oliver Twist Charles Dickens
+* The Dead James Joyce
+* Dubliners James Joyce
+* Double Star Robert Heinlein
+* Starbeast Robert Heinlein
+* Starman Jones Robert Heinlein
+* Have Spacesuit; Will Travel Robert Heinlein
+* Stranger in a Strange Land Robert Heinlein
+* A Little Cloud
+* God Emperor of Dune Frank Herbert
+* Hills Like White Elephants Ernest Hemingway
+* A Clean, Well-lighted Place Ernest Hemingway
+* The Big Two-hearted River Ernest Hemingway 
+* Murphy Samuel Beckett
+* Waiting for Godot Samuel Beckett
+* Gift of the Magi O'Henry
+* The Incident at owl Creek Bridge Ambrose Bierce
+* Light of Other Days
+* Twelve Jars of Relish - Lord Dunsany
+* Iliad - Homer
+* Odyssey - Homer
+* The English Patient Michael Ondatje
+* Course of the Heart - Michael John Harrison
+* The Hobbit - JRR Tolkien
+* Lord of the Rings - JRR Tolkien
+* Silmarillion - JRR Tolkien
+* Song of Ice and Fire - George R. R. Martin
+* Dahlgren - Samuel R. Delaney
+* Thin Man - Dashiel Hammett
+* The Maltese Falcon -  Dashiel Hammett
+* Among Others - Jo Walton
+* Dinner at Deviant's Palace - Tim Powers 
+* Snowflake Method - Randy Ingermann
+* The Magus - John Fowles
+* Turn of the Screw - Henry James
+
+## Plays
+
+* Comedy of Errors - Shakespeare
+* Hamlet - Shakespeare
+
+## Movies
+
+* Casablanca
+* Sea of Love
+* The Usual Suspects
+* The Perils of Pauline
+* Pulp Fiction
+* Juno
+* Psycho
+* Memento
+* The Sixth Sense
+* Planet of the Apes (1969)
+* Tootsie
+* When Harry Met Sally
+* The Crying Game
+* Hotel Beaux Sejour
+* Chinatown
+* Star Wars
+* The Empire Strikes Back
+* The Matrix
