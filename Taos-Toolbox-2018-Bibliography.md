@@ -50,7 +50,6 @@
 * The Maltese Falcon -  Dashiel Hammett
 * Among Others - Jo Walton
 * Dinner at Deviant's Palace - Tim Powers 
-* Snowflake Method - Randy Ingermann
 * The Magus - John Fowles
 * Turn of the Screw - Henry James
 
@@ -58,6 +57,12 @@
 
 * Comedy of Errors - Shakespeare
 * Hamlet - Shakespeare
+
+## Nonfiction
+
+* Snowflake Method - Randy Ingermann
+
+
 
 ## Movies
 
