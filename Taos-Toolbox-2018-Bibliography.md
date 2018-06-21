@@ -78,7 +78,7 @@
 
 ## Nonfiction
 
-* Snowflake Method - Randy Ingermann
+* How to Write a Novel Using the Snowflake Method by Randy Ingermanson 
 * Habital Planets for Men - Rand Corp
 
 
@@ -93,7 +93,7 @@
 * Psycho
 * Memento
 * The Sixth Sense
-* Planet of the Apes (1969)
+* Planet of the Apes (1968)
 * Tootsie
 * When Harry Met Sally
 * The Crying Game
@@ -102,3 +102,4 @@
 * Star Wars
 * The Empire Strikes Back
 * The Matrix
+* A.I. - Spielberg
