@@ -1,7 +1,7 @@
 ## Assigned
 
 * Nova by Samuel Delaney
-* If I Were a Dinosaur My Love Sarah Pinsker
+* [If I Were a Dinosaur My Love](https://www.apex-magazine.com/if-you-were-a-dinosaur-my-love/) by Sarah Pinsker
 * by Mike Resnick
 
 ## By Instructors
