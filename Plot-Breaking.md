@@ -1,3 +1,15 @@
+## Materials
+
+* Index cards
+* Multicolored markers
+* Tape
+* A blank wall
+* A camera (phone will do) to take a picture of the result
+
+Might be able to use Scrivener cork board view and a projector; but tactile cards are nice and probably easier to use.
+
+## Organization
+
 * Character column on left: one card per character, color coded
 * Mystery column on right: One card per unsolved mystery. Remove each card as it's resolved.
 * Acts columns in middle: One column per act.
