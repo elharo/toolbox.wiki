@@ -4,14 +4,29 @@
 * If I Were a Dinosaur My Love Sarah Pinsker
 * by Mike Resnick
 
+## By Instructors
 
-## Mentioned
- 
+
 * Beggars in Spain by Nancy Kress
+* Dogs by Nancy Kress
+* By Fools Like Me by Nancy Kress
 * Kitty Goes to Washington by Carrie Vaughn
 * Kitty and the Midnight Hour by Carrie Vaughn
 * Bannerless by Carrie Vaughn
 * Paranormal Bromance by Carrie Vaughn
+* Praxis Walter Jon Williams
+* Song of Ice and Fire - George R. R. Martin
+* Sandkings - George R. R. Martin
+
+
+## Mentioned
+
+* Eternal Blight Julie E. Czerneda
+* Red Mars - Kim Stanley Robinson
+* Shadow of a New Sun - Gene Wolfe
+* The Planet Remade - Oliver Norton
+* The Godfather - Mario Puzo
+* Little Brother - Cory Doctorow
 * Pathological by Jinkang Wang and Jeremy Tiang
 * The Prince and the Pauper by Mark Twain
 * The Davinci Code Dan Brown
@@ -44,7 +59,6 @@
 * The Hobbit - JRR Tolkien
 * Lord of the Rings - JRR Tolkien
 * Silmarillion - JRR Tolkien
-* Song of Ice and Fire - George R. R. Martin
 * Dahlgren - Samuel R. Delaney
 * Thin Man - Dashiel Hammett
 * The Maltese Falcon -  Dashiel Hammett
@@ -52,6 +66,9 @@
 * Dinner at Deviant's Palace - Tim Powers 
 * The Magus - John Fowles
 * Turn of the Screw - Henry James
+* Neuromancer - William Gibson
+* For Love of Grace - Suzanne
+
 
 ## Plays
 
@@ -61,7 +78,7 @@
 ## Nonfiction
 
 * Snowflake Method - Randy Ingermann
-
+* Habital Planets for Men - Rand Corp
 
 
 ## Movies
