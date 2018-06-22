@@ -2,7 +2,7 @@
 
 * Nova by Samuel Delaney
 * "[If You Were a Dinosaur My Love](https://www.apex-magazine.com/if-you-were-a-dinosaur-my-love/)" by Rachel Swirsky
-* "For I Have Touched the Sky" by Mike Resnick, 1989, Hugo and Nebula Best Novelette 1990, Originally in Fantasy & Science Fiction
+* "For I Have Touched the Sky" by Mike Resnick, 1989, 1990 Hugo and Nebula Best Novelette nominee, Originally in Fantasy & Science Fiction
 
 ## By Instructors
 
