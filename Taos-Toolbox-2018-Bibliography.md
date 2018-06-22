@@ -10,9 +10,9 @@
 * [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/), Nancy Kress
 * [Dogs](https://www.amazon.com/exec/obidos/ISBN=B00B60824Y/cafeaulaitA), Nancy Kress
 * "By Fools Like Me", Nancy Kress, 2007
-* [Kitty Goes to Washington](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
-* [Kitty and the Midnight Hour](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
-* [Bannerless](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
+* [Kitty Goes to Washington](https://www.amazon.com/exec/obidos/ISBN=B0010SIPMQ/cafeaulaitA), Carrie Vaughn
+* [Kitty and the Midnight Hour](https://www.amazon.com/exec/obidos/ISBN=B0012Y1GMO/cafeaulaitA), Carrie Vaughn
+* [Bannerless](https://www.amazon.com/exec/obidos/ISBN=B01I4FPM64/cafeaulaitA), Carrie Vaughn
 * [Paranormal Bromance](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
 * [Praxis](https://www.amazon.com/exec/obidos/ISBN=B000UOJTRQ/cafeaulaitA),  Walter Jon Williams
 * [Song of Ice and Fire](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA), George R. R. Martin
@@ -21,7 +21,7 @@
 
 ## Mentioned
 
-* Jane Eyre
+* [Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
 * Pride and Prejudice
 * Kirinyaga Mike Resnick
 * Eternal Blight Julie E. Czerneda
