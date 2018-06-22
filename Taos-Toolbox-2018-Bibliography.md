@@ -7,16 +7,16 @@
 ## By Instructors
 
 
-* [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/) by Nancy Kress
-* [Dogs by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=B00B60824Y/cafeaulaitA)
-* "By Fools Like Me" by Nancy Kress, 2007
-* [Kitty Goes to Washington by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Kitty and the Midnight Hour by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Bannerless by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Paranormal Bromance by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Praxis Walter Jon Williams](https://www.amazon.com/exec/obidos/ISBN=B000UOJTRQ/cafeaulaitA)
-* [Song of Ice and Fire - George R. R. Martin](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA)
-* [Sandkings - George R. R. Martin](https://www.amazon.com/exec/obidos/ISBN=B000NQ76FS/cafeaulaitA)
+* [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/), Nancy Kress
+* [Dogs](https://www.amazon.com/exec/obidos/ISBN=B00B60824Y/cafeaulaitA), Nancy Kress
+* "By Fools Like Me", Nancy Kress, 2007
+* [Kitty Goes to Washington](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
+* [Kitty and the Midnight Hour](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
+* [Bannerless](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
+* [Paranormal Bromance](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA), Carrie Vaughn
+* [Praxis](https://www.amazon.com/exec/obidos/ISBN=B000UOJTRQ/cafeaulaitA),  Walter Jon Williams
+* [Song of Ice and Fire](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA), George R. R. Martin
+* [Sandkings](https://www.amazon.com/exec/obidos/ISBN=B000NQ76FS/cafeaulaitA), George R. R. Martin
 
 
 ## Mentioned
