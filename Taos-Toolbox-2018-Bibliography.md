@@ -8,15 +8,15 @@
 
 
 * [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/) by Nancy Kress
-* Dogs by Nancy Kress
-* By Fools Like Me by Nancy Kress
-* Kitty Goes to Washington by Carrie Vaughn
-* Kitty and the Midnight Hour by Carrie Vaughn
-* Bannerless by Carrie Vaughn
-* Paranormal Bromance by Carrie Vaughn
-* Praxis Walter Jon Williams
-* Song of Ice and Fire - George R. R. Martin
-* Sandkings - George R. R. Martin
+* [Dogs by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [By Fools Like Me by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Kitty Goes to Washington by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Kitty and the Midnight Hour by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Bannerless by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Paranormal Bromance by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Praxis Walter Jon Williams](https://www.amazon.com/exec/obidos/ISBN=B000UOJTRQ/cafeaulaitA)
+* [Song of Ice and Fire - George R. R. Martin](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA)
+* [Sandkings - George R. R. Martin](https://www.amazon.com/exec/obidos/ISBN=B000NQ76FS/cafeaulaitA)
 
 
 ## Mentioned
