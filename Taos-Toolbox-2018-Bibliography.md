@@ -1,8 +1,8 @@
 ## Assigned
 
 * Nova by Samuel Delaney
-* [If You Were a Dinosaur My Love](https://www.apex-magazine.com/if-you-were-a-dinosaur-my-love/) by Rachel Swirsky
-* by Mike Resnick
+* "[If You Were a Dinosaur My Love](https://www.apex-magazine.com/if-you-were-a-dinosaur-my-love/)" by Rachel Swirsky
+* "For I Have Touched the Sky" by Mike Resnick, 1989, Hugo and Nebula Best Novelette 1990, Originally in Fantasy & Science Fiction
 
 ## By Instructors
 
@@ -21,6 +21,7 @@
 
 ## Mentioned
 
+* Kirinyaga Mike Resnick
 * Eternal Blight Julie E. Czerneda
 * Red Mars - Kim Stanley Robinson
 * Shadow of a New Sun - Gene Wolfe
