@@ -22,8 +22,8 @@
 ## Mentioned
 
 * [Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
-* Pride and Prejudice
-* Kirinyaga Mike Resnick
+* [Pride and Prejudice](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm)
+* Kirinyaga, Mike Resnick
 * Eternal Blight Julie E. Czerneda
 * Red Mars - Kim Stanley Robinson
 * Shadow of a New Sun - Gene Wolfe
