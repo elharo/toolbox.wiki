@@ -8,8 +8,8 @@
 
 
 * [Beggars in Spain](https://www.amazon.com/exec/obidos/ISBN=B0029PBVHU/cafeaulaitA/) by Nancy Kress
-* [Dogs by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [By Fools Like Me by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Dogs by Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=B00B60824Y/cafeaulaitA)
+* "By Fools Like Me" by Nancy Kress, 2007
 * [Kitty Goes to Washington by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Kitty and the Midnight Hour by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Bannerless by Carrie Vaughn](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
