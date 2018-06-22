@@ -21,6 +21,8 @@
 
 ## Mentioned
 
+* Jane Eyre
+* Pride and Prejudice
 * Kirinyaga Mike Resnick
 * Eternal Blight Julie E. Czerneda
 * Red Mars - Kim Stanley Robinson
@@ -76,6 +78,7 @@
 
 * Comedy of Errors - Shakespeare
 * Hamlet - Shakespeare
+* Romeo and Juliet - Shakespeare
 
 ## Nonfiction
 
