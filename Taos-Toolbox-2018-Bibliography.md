@@ -42,8 +42,9 @@
 * [Double Star Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=1612422853/cafeaulaitA)
 * [The Star Beast Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=B00AP9S2QU/cafeaulaitA)
 * [Starman Jones Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=1451638442/cafeaulaitA)
-* [Have Space Suit, Will Travel Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=0345324412/cafeaulaitA)
-* [Stranger in a Strange Land Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=0441790348/cafeaulaitA)
+* [Have Space Suit, Will Travel](https://www.amazon.com/exec/obidos/ISBN=0345324412/cafeaulaitA), Robert Heinlein
+* [Stranger in a Strange Land](https://www.amazon.com/exec/obidos/ISBN=0441790348/cafeaulaitA),  Robert Heinlein
+* [The Puppet Masters](https://www.amazon.com/exec/obidos/ISBN=0441790348/cafeaulaitA), Robert Heinlein
 * [A Little Cloud](https://www.amazon.com/exec/obidos/ISBN=1502734699/cafeaulaitA), James Joyce
 * [God Emperor of Dune Frank Herbert](https://www.amazon.com/exec/obidos/ISBN=0441294677/cafeaulaitA)
 * [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
