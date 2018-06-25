@@ -54,8 +54,6 @@
 * [An Occurrence at Owl Creek Bridge](https://americanliterature.com/author/ambrose-bierce/short-story/an-occurrence-at-owl-creek-bridge), Ambrose Bierce
 * [Light of Other Days](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Twelve Jars of Relish - Lord Dunsany](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Iliad - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Odyssey - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The English Patient Michael Ondatje](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Course of the Heart - Michael John Harrison](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The Hobbit - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
@@ -72,7 +70,8 @@
 * For Love of Grace - Suzanne ????
 * Tristram Shandy
 * The Lovers, Philip Jose Farmer
-* Winnegan's Fake,  Philip Jose Farmer
+* Winnegan's Fake, Philip Jose Farmer
+* Moby Dick, Herman Melville
 
 ## Plays
 
@@ -117,3 +116,10 @@
 ## TV
 
 * The Expanse
+
+
+## Poetry
+
+* The Rhyme of the Ancient Mariner, Samuel Taylor Coleridge
+* [Iliad - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Odyssey - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
