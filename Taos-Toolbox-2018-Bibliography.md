@@ -71,6 +71,8 @@
 * [Neuromancer - William Gibson](https://www.amazon.com/exec/obidos/ISBN=0441569595/cafeaulaitA)
 * For Love of Grace - Suzanne ????
 * Tristram Shandy
+* The Lovers, Philip Jose Farmer
+* Winnegan's Fake,  Philip Jose Farmer
 
 ## Plays
 
