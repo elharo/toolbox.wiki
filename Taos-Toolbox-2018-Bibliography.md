@@ -79,6 +79,7 @@
 * Comedy of Errors - Shakespeare
 * Hamlet - Shakespeare
 * Romeo and Juliet - Shakespeare
+* Rosencrantz and Guildenstern are Dead - Tom Stoppard
 
 ## Nonfiction
 
@@ -108,4 +109,8 @@
 * The Matrix
 * A.I. - Stephen Spielberg
 * Avatar - James Cameron
+* West Side Story
+
+## TV
+
 * The Expanse
