@@ -71,6 +71,7 @@
 * Tristram Shandy
 * The Lovers, Philip Jose Farmer
 * Winnegan's Fake, Philip Jose Farmer
+* Finnegan's Wake, James Joyce
 * Moby Dick, Herman Melville
 
 ## Plays
