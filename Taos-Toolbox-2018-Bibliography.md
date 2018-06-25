@@ -49,8 +49,8 @@
 * [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
 * [A Clean, Well-lighted Place Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
 * [The Big Two-hearted River Ernest Hemingway ](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
-* [Gift of the Magi O'Henry](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [The Incident at owl Creek Bridge Ambrose Bierce](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* ["The Gift of the Magi"](https://www.auburn.edu/~vestmon/Gift_of_the_Magi.html), O'Henry
+* [An Occurrence at Owl Creek Bridge](https://americanliterature.com/author/ambrose-bierce/short-story/an-occurrence-at-owl-creek-bridge), Ambrose Bierce
 * [Light of Other Days](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Twelve Jars of Relish - Lord Dunsany](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Iliad - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
