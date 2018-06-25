@@ -21,11 +21,11 @@
 
 ## Mentioned
 
-* [[Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
-* [[Pride and Prejudice](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm)
-* [Kirinyaga, Mike Resnick](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Eternal Blight Julie E. Czerneda](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Red Mars - Kim Stanley Robinson](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
+* [Pride and Prejudice](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm)
+* [Kirinyaga, Mike Resnick](https://www.amazon.com/exec/obidos/ISBN=0345417011/cafeaulaitA)
+* [Eternal Blight Julie E. Czerneda](https://www.amazon.com/exec/obidos/ISBN=0756409527/cafeaulaitA)
+* [Red Mars - Kim Stanley Robinson](https://www.amazon.com/exec/obidos/ISBN=0553560735/cafeaulaitA)
 * [Shadow of a New Sun - Gene Wolfe](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The Godfather - Mario Puzo](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
