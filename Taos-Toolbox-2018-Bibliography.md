@@ -69,7 +69,7 @@
 * [Turn of the Screw - Henry James](http://www.gutenberg.org/files/209/209-h/209-h.htm)
 * [Neuromancer - William Gibson](https://www.amazon.com/exec/obidos/ISBN=0441569595/cafeaulaitA)
 * For Love of Grace - Suzanne ????
-
+* Tristram Shandy
 
 ## Plays
 
@@ -85,7 +85,7 @@
 * How to Write a Novel Using the Snowflake Method by Randy Ingermanson 
 * Habital Planets for Men - Rand Corp
 * [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=069117590X/cafeaulaitA)
-
+* The Motion of Light in Water, Samuel R. Delaney
 
 ## Movies
 
