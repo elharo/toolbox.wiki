@@ -21,57 +21,57 @@
 
 ## Mentioned
 
-* [Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
-* [Pride and Prejudice](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm)
-* Kirinyaga, Mike Resnick
-* Eternal Blight Julie E. Czerneda
-* Red Mars - Kim Stanley Robinson
-* Shadow of a New Sun - Gene Wolfe
-* The Planet Remade - Oliver Norton
-* The Godfather - Mario Puzo
-* Little Brother - Cory Doctorow
-* Pathological by Jinkang Wang and Jeremy Tiang
-* The Prince and the Pauper by Mark Twain
-* Huck Finn by Mark Twain
-* The Davinci Code Dan Brown
-* Vorkosigan Saga Lois McMaster Bujold
-* The Vampyre by Dr. John William Polidori
-* Great Expectations Charles Dickens
-* Oliver Twist Charles Dickens
-* The Dead James Joyce
-* Dubliners James Joyce
-* Double Star Robert Heinlein
-* Starbeast Robert Heinlein
-* Starman Jones Robert Heinlein
-* Have Spacesuit; Will Travel Robert Heinlein
-* Stranger in a Strange Land Robert Heinlein
-* A Little Cloud
-* God Emperor of Dune Frank Herbert
-* Hills Like White Elephants Ernest Hemingway
-* A Clean, Well-lighted Place Ernest Hemingway
-* The Big Two-hearted River Ernest Hemingway 
-* Murphy Samuel Beckett
-* Waiting for Godot Samuel Beckett
-* Gift of the Magi O'Henry
-* The Incident at owl Creek Bridge Ambrose Bierce
-* Light of Other Days
-* Twelve Jars of Relish - Lord Dunsany
-* Iliad - Homer
-* Odyssey - Homer
-* The English Patient Michael Ondatje
-* Course of the Heart - Michael John Harrison
-* The Hobbit - JRR Tolkien
-* Lord of the Rings - JRR Tolkien
-* Silmarillion - JRR Tolkien
-* Dahlgren - Samuel R. Delaney
-* Thin Man - Dashiel Hammett
-* The Maltese Falcon -  Dashiel Hammett
-* Among Others - Jo Walton
-* Dinner at Deviant's Palace - Tim Powers 
-* The Magus - John Fowles
-* Turn of the Screw - Henry James
-* Neuromancer - William Gibson
-* For Love of Grace - Suzanne
+* [[Jane Eyre](http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1260)
+* [[Pride and Prejudice](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm)
+* [Kirinyaga, Mike Resnick](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Eternal Blight Julie E. Czerneda](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Red Mars - Kim Stanley Robinson](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Shadow of a New Sun - Gene Wolfe](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Godfather - Mario Puzo](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Little Brother - Cory Doctorow](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Pathological by Jinkang Wang and Jeremy Tiang](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Prince and the Pauper by Mark Twain](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Huck Finn by Mark Twain](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Davinci Code Dan Brown](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Vorkosigan Saga Lois McMaster Bujold](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Vampyre by Dr. John William Polidori](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Great Expectations Charles Dickens](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Oliver Twist Charles Dickens](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Dead James Joyce](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Dubliners James Joyce](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Double Star Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Starbeast Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Starman Jones Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Have Spacesuit; Will Travel Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Stranger in a Strange Land Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [A Little Cloud](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [God Emperor of Dune Frank Herbert](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [A Clean, Well-lighted Place Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Big Two-hearted River Ernest Hemingway ](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Murphy Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Waiting for Godot Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Gift of the Magi O'Henry](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Incident at owl Creek Bridge Ambrose Bierce](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Light of Other Days](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Twelve Jars of Relish - Lord Dunsany](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Iliad - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Odyssey - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The English Patient Michael Ondatje](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Course of the Heart - Michael John Harrison](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Hobbit - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Lord of the Rings - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Silmarillion - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Dahlgren - Samuel R. Delaney](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Thin Man - Dashiel Hammett](https://www.amazon.com/exec/obidos/ISBN=0679722637/cafeaulaitA)
+* [The Maltese Falcon - Dashiel Hammett](http://www.gutenbergcanada.ca/ebooks/hammettd-maltesefalcon/hammettd-maltesefalcon-00-h.html)
+* [Among Others - Jo Walton](https://www.amazon.com/exec/obidos/ISBN=0765331721/cafeaulaitA)
+* [Dinner at Deviant's Palace - Tim Powers](https://www.amazon.com/exec/obidos/ISBN=0441148786/cafeaulaitA)
+* [The Magus - John Fowles](https://www.amazon.com/exec/obidos/ISBN=0440351626/cafeaulaitA)
+* [Turn of the Screw - Henry James](http://www.gutenberg.org/files/209/209-h/209-h.htm)
+* [Neuromancer - William Gibson](https://www.amazon.com/exec/obidos/ISBN=0441569595/cafeaulaitA)
+* For Love of Grace - Suzanne ????
 
 
 ## Plays
