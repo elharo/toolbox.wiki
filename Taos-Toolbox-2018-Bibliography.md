@@ -26,8 +26,7 @@
 * [Kirinyaga, Mike Resnick](https://www.amazon.com/exec/obidos/ISBN=0345417011/cafeaulaitA)
 * [Eternal Blight Julie E. Czerneda](https://www.amazon.com/exec/obidos/ISBN=0756409527/cafeaulaitA)
 * [Red Mars - Kim Stanley Robinson](https://www.amazon.com/exec/obidos/ISBN=0553560735/cafeaulaitA)
-* [Shadow of a New Sun - Gene Wolfe](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Book of a New Sun - Gene Wolfe](https://www.amazon.com/exec/obidos/ISBN=0312890176/cafeaulaitA)
 * [The Godfather - Mario Puzo](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Little Brother - Cory Doctorow](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Pathological by Jinkang Wang and Jeremy Tiang](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
@@ -85,6 +84,7 @@
 
 * How to Write a Novel Using the Snowflake Method by Randy Ingermanson 
 * Habital Planets for Men - Rand Corp
+* [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=069117590X/cafeaulaitA)
 
 
 ## Movies
