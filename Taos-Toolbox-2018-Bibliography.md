@@ -40,17 +40,15 @@
 * [The Dead James Joyce](http://www.gutenberg.org/files/2814/2814-h/2814-h.htm#link2H_4_0015)
 * [Dubliners James Joyce](http://www.gutenberg.org/files/2814/2814-h/2814-h.htm)
 * [Double Star Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=1612422853/cafeaulaitA)
-* [Starbeast Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Starman Jones Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Have Spacesuit; Will Travel Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Stranger in a Strange Land Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [A Little Cloud](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [God Emperor of Dune Frank Herbert](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [A Clean, Well-lighted Place Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [The Big Two-hearted River Ernest Hemingway ](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Murphy Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Waiting for Godot Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Star Beast Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=B00AP9S2QU/cafeaulaitA)
+* [Starman Jones Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=1451638442/cafeaulaitA)
+* [Have Space Suit, Will Travel Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=0345324412/cafeaulaitA)
+* [Stranger in a Strange Land Robert Heinlein](https://www.amazon.com/exec/obidos/ISBN=0441790348/cafeaulaitA)
+* [A Little Cloud](https://www.amazon.com/exec/obidos/ISBN=1502734699/cafeaulaitA), James Joyce
+* [God Emperor of Dune Frank Herbert](https://www.amazon.com/exec/obidos/ISBN=0441294677/cafeaulaitA)
+* [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
+* [A Clean, Well-lighted Place Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
+* [The Big Two-hearted River Ernest Hemingway ](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
 * [Gift of the Magi O'Henry](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The Incident at owl Creek Bridge Ambrose Bierce](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Light of Other Days](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
@@ -79,6 +77,8 @@
 * Hamlet - Shakespeare
 * Romeo and Juliet - Shakespeare
 * Rosencrantz and Guildenstern are Dead - Tom Stoppard
+* [Murphy Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Waiting for Godot Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 
 ## Nonfiction
 
