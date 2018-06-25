@@ -73,6 +73,8 @@
 * Winnegan's Fake, Philip Jose Farmer
 * Finnegan's Wake, James Joyce
 * Moby Dick, Herman Melville
+* [The Chronicles of Thomas Covenant](https://www.amazon.com/exec/obidos/ISBN=B00171F5TC/cafeaulaitA), Stephen R. Donaldson
+* The Chronicles of Amber, Roger Zelazney
 
 ## Plays
 
