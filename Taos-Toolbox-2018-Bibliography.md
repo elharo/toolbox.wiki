@@ -17,6 +17,7 @@
 * [Praxis](https://www.amazon.com/exec/obidos/ISBN=B000UOJTRQ/cafeaulaitA),  Walter Jon Williams
 * [Song of Ice and Fire](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA), George R. R. Martin
 * [Sandkings](https://www.amazon.com/exec/obidos/ISBN=B000NQ76FS/cafeaulaitA), George R. R. Martin
+* The Best of Nancy Kress
 
 
 ## Mentioned
