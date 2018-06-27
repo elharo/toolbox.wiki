@@ -47,15 +47,14 @@
 * [The Puppet Masters](https://www.amazon.com/exec/obidos/ISBN=0441790348/cafeaulaitA), Robert Heinlein
 * [A Little Cloud](https://www.amazon.com/exec/obidos/ISBN=1502734699/cafeaulaitA), James Joyce
 * [God Emperor of Dune Frank Herbert](https://www.amazon.com/exec/obidos/ISBN=0441294677/cafeaulaitA)
-* [Hills Like White Elephants Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
-* [A Clean, Well-lighted Place Ernest Hemingway](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
+* "Hills Like White Elephants", Ernest Hemingway
+* ["A Clean, Well-lighted Place"](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA),  Ernest Hemingway
 * [The Big Two-hearted River Ernest Hemingway ](https://www.amazon.com/exec/obidos/ISBN=0684843323/cafeaulaitA)
 * ["The Gift of the Magi"](https://www.auburn.edu/~vestmon/Gift_of_the_Magi.html), O'Henry
 * [An Occurrence at Owl Creek Bridge](https://americanliterature.com/author/ambrose-bierce/short-story/an-occurrence-at-owl-creek-bridge), Ambrose Bierce
-* [Light of Other Days](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Twelve Jars of Relish - Lord Dunsany](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Two Jars of Relish - Lord Dunsany](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [The English Patient Michael Ondatje](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Course of the Heart - Michael John Harrison](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Course of the Heart - Michael John Harrison](https://www.amazon.com/exec/obidos/ISBN=1892389983/cafeaulaitA)
 * [The Hobbit - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Lord of the Rings - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
 * [Silmarillion - JRR Tolkien](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
@@ -75,6 +74,9 @@
 * Moby Dick, Herman Melville
 * [The Chronicles of Thomas Covenant](https://www.amazon.com/exec/obidos/ISBN=B00171F5TC/cafeaulaitA), Stephen R. Donaldson
 * The Chronicles of Amber, Roger Zelazney
+* The Hunger Games, Suzanne Collins
+* "Inconstant Moon", Larry Niven
+* 50 Shades of Gray, E. L. James
 
 ## Plays
 
