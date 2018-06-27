@@ -83,15 +83,15 @@
 * Comedy of Errors - Shakespeare
 * Hamlet - Shakespeare
 * Romeo and Juliet - Shakespeare
-* Rosencrantz and Guildenstern are Dead - Tom Stoppard
-* [Murphy Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Waiting for Godot Samuel Beckett](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [Rosencrantz and Guildenstern are Dead](https://www.amazon.com/exec/obidos/ISBN=0802126219/cafeaulaitA), Tom Stoppard
+* [Murphy](https://www.amazon.com/exec/obidos/ISBN=0802144454/cafeaulaitA),  Samuel Beckett
+* [Waiting for Godot](https://www.amazon.com/exec/obidos/ISBN=080214442X/cafeaulaitA), Waiting for Godot
 
 ## Nonfiction
 
 * How to Write a Novel Using the Snowflake Method by Randy Ingermanson 
 * Habital Planets for Men - Rand Corp
-* [The Planet Remade - Oliver Norton](https://www.amazon.com/exec/obidos/ISBN=069117590X/cafeaulaitA)
+* [The Planet Remade](https://www.amazon.com/exec/obidos/ISBN=069117590X/cafeaulaitA), Oliver Norton
 * The Motion of Light in Water, Samuel R. Delaney
 
 ## Movies
@@ -125,6 +125,6 @@
 
 ## Poetry
 
-* The Rhyme of the Ancient Mariner, Samuel Taylor Coleridge
-* [Iliad - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
-* [Odyssey - Homer](https://www.amazon.com/exec/obidos/ISBN=/cafeaulaitA)
+* [The Rime of the Ancient Mariner](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834), Samuel Taylor Coleridge
+* [Iliad - Homer](http://classics.mit.edu/Homer/iliad.html)
+* [Odyssey - Homer](http://classics.mit.edu/Homer/odyssey.html)
