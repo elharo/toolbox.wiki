@@ -18,6 +18,7 @@
 * [Song of Ice and Fire](https://www.amazon.com/exec/obidos/ISBN=0345535529/cafeaulaitA), George R. R. Martin
 * [Sandkings](https://www.amazon.com/exec/obidos/ISBN=B000NQ76FS/cafeaulaitA), George R. R. Martin
 * [The Best of Nancy Kress](https://www.amazon.com/exec/obidos/ISBN=B0152BWHCA/cafeaulaitA)
+* Metropolitan, Walter Jon Williams
 
 ## Mentioned
 
@@ -77,6 +78,12 @@
 * The Hunger Games, Suzanne Collins
 * "Inconstant Moon", Larry Niven
 * 50 Shades of Gray, E. L. James
+* The USA Trilogy, John dos Passos
+* 1968, Joe Haldeman
+* Illegal Alien, Robert J. Sawyer
+* Uplift, David Brin
+* Bone Music, Alan Rodgers
+
 
 ## Plays
 
@@ -93,6 +100,7 @@
 * Habital Planets for Men - Rand Corp
 * [The Planet Remade](https://www.amazon.com/exec/obidos/ISBN=069117590X/cafeaulaitA), Oliver Norton
 * The Motion of Light in Water, Samuel R. Delaney
+* I Have This Nifty Idea, Mike Resnick
 
 ## Movies
 
